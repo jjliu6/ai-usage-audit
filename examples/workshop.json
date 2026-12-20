@@ -1,0 +1,308 @@
+{
+  "version": 2,
+  "language": "en",
+  "timezone": "UTC",
+  "sample": "census",
+  "windows": [
+    "Jan",
+    "Feb"
+  ],
+  "scope": "Fictional newsletter workshop · January and February 2026",
+  "coverage": "All 14 synthetic conversations in this exercise. Two traces of one proof were joined, leaving 13 tasks. One fragment has unknown mode. No offline approvals are visible. One coder, no independent replication.",
+  "findings": [
+    {
+      "observation": "Two editorial objections did different jobs. One restored an agreed accessibility check. The other introduced a new visual standard.",
+      "alternative": "A shared checklist outside the record may already have covered axis scales. Both objections could then be repairs.",
+      "test": "For the next six proofs, record the checklist before editing. Count restored requirements separately from new ones and check for missed accessibility issues.",
+      "ids": [
+        "T04",
+        "T09"
+      ]
+    },
+    {
+      "observation": "One preview was explicitly waiting for review. Another had no recorded reply. Only the first belongs in the observed queue.",
+      "alternative": "The editor may already have reviewed the second preview offline. These traces cannot establish an attention bottleneck.",
+      "test": "For one week record handoff and review times, including offline decisions. Compare pending counts at the same hour each day.",
+      "ids": [
+        "T05",
+        "T11"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T01",
+      "date": "2026-01-01",
+      "window": "Jan",
+      "domain": "writing",
+      "brief": "delegate",
+      "mode": "L3",
+      "stages": [
+        "frame",
+        "check",
+        "decide"
+      ],
+      "agents": [
+        "assistant"
+      ],
+      "correction": "yes",
+      "iteration": "repair",
+      "review": "accepted",
+      "outcome": "verified",
+      "evidence": "A draft used the wrong unit. The editor restored the brief’s unit and checked the new table.",
+      "response": "Editor pointed out the unit error."
+    },
+    {
+      "id": "T02",
+      "date": "2026-01-02",
+      "window": "Jan",
+      "domain": "research",
+      "brief": "ask",
+      "mode": "L1",
+      "stages": [
+        "frame"
+      ],
+      "agents": [
+        "assistant"
+      ],
+      "correction": "?",
+      "iteration": "?",
+      "review": "na",
+      "outcome": "?",
+      "evidence": "Two explanations were compared. The record ends before the learner replies."
+    },
+    {
+      "id": "T03",
+      "date": "2026-01-03",
+      "window": "Jan",
+      "domain": "writing",
+      "brief": "co",
+      "mode": "L2",
+      "stages": [
+        "frame",
+        "steer",
+        "decide"
+      ],
+      "agents": [
+        "assistant"
+      ],
+      "correction": "no",
+      "iteration": "advance",
+      "review": "accepted",
+      "outcome": "reported",
+      "evidence": "Writer and assistant discovered a new audience and changed the examples.",
+      "response": "Writer approved the new examples."
+    },
+    {
+      "id": "T04",
+      "date": "2026-01-04",
+      "window": "Jan",
+      "domain": "publishing",
+      "brief": "act",
+      "mode": "L4",
+      "stages": [
+        "frame",
+        "check",
+        "decide"
+      ],
+      "agents": [
+        "assistant",
+        "reviewer"
+      ],
+      "correction": "yes",
+      "iteration": "repair",
+      "review": "accepted",
+      "outcome": "verified",
+      "evidence": "The preview missed alt text required by the checklist. A second agent reviewed the corrected page.",
+      "response": "User flagged the missing alternative text.",
+      "receipt": "Preview revision and accessibility check recorded."
+    },
+    {
+      "id": "T05",
+      "date": "2026-01-05",
+      "window": "Jan",
+      "domain": "publishing",
+      "brief": "act",
+      "mode": "L4",
+      "stages": [
+        "frame"
+      ],
+      "agents": [
+        "assistant"
+      ],
+      "correction": "?",
+      "iteration": "?",
+      "review": "pending",
+      "outcome": "verified",
+      "evidence": "Staging page created. Editor explicitly put review on tomorrow’s list.",
+      "response": null,
+      "receipt": "Staging write receipt.",
+      "queue": "Editor explicitly scheduled review for the next morning."
+    },
+    {
+      "id": "T06",
+      "date": "2026-01-06",
+      "window": "Jan",
+      "domain": "research",
+      "brief": "ask",
+      "mode": "L1",
+      "stages": [
+        "check"
+      ],
+      "agents": [
+        "assistant"
+      ],
+      "correction": "no",
+      "iteration": "none",
+      "review": "na",
+      "outcome": "?",
+      "evidence": "Learner independently restated the definition and checked it against a glossary.",
+      "response": "Learner confirmed the definition."
+    },
+    {
+      "id": "T07",
+      "date": "2026-02-01",
+      "window": "Feb",
+      "domain": "writing",
+      "brief": "delegate",
+      "mode": "L3",
+      "stages": [
+        "frame",
+        "check",
+        "decide"
+      ],
+      "agents": [
+        "assistant"
+      ],
+      "correction": "no",
+      "iteration": "none",
+      "review": "accepted",
+      "outcome": "reported",
+      "evidence": "Editor approved a complete outline after checking the target length.",
+      "response": "Length approved."
+    },
+    {
+      "id": "T08",
+      "date": "2026-02-02",
+      "window": "Feb",
+      "domain": "publishing",
+      "brief": "act",
+      "mode": "L4",
+      "stages": [
+        "frame",
+        "check",
+        "decide"
+      ],
+      "agents": [
+        "assistant"
+      ],
+      "correction": "no",
+      "iteration": "none",
+      "review": "accepted",
+      "outcome": "verified",
+      "evidence": "A proofreader checked both image captions on the staged newsletter.",
+      "response": "Both captions explicitly approved.",
+      "receipt": "Test send logged."
+    },
+    {
+      "id": "T09",
+      "date": "2026-02-03",
+      "window": "Feb",
+      "domain": "publishing",
+      "brief": "co",
+      "mode": "L4",
+      "stages": [
+        "steer",
+        "check",
+        "decide"
+      ],
+      "agents": [
+        "assistant"
+      ],
+      "correction": "yes",
+      "iteration": "advance",
+      "review": "accepted",
+      "outcome": "verified",
+      "evidence": "After staging, the editor rejected a compressed axis and introduced a new rule to align scales.",
+      "response": "Rejected the initial scale.",
+      "receipt": "Second preview and matching scales confirmed.",
+      "delta": "The assistant chose the narrow axis. The editor requested a common scale. The revised proof shows it. Reader comprehension remains untested."
+    },
+    {
+      "id": "T10",
+      "date": "2026-02-04",
+      "window": "Feb",
+      "domain": "writing",
+      "brief": "delegate",
+      "mode": "L3",
+      "stages": [
+        "frame"
+      ],
+      "agents": [
+        "assistant"
+      ],
+      "correction": "?",
+      "iteration": "?",
+      "review": "?",
+      "outcome": "reported",
+      "evidence": "Full draft delivered. Follow-up unavailable."
+    },
+    {
+      "id": "T11",
+      "date": "2026-02-05",
+      "window": "Feb",
+      "domain": "publishing",
+      "brief": "act",
+      "mode": "L4",
+      "stages": [
+        "frame"
+      ],
+      "agents": [
+        "assistant"
+      ],
+      "correction": "?",
+      "iteration": "?",
+      "review": "?",
+      "outcome": "verified",
+      "evidence": "A preview was successfully saved but no editor reply was captured.",
+      "response": null,
+      "receipt": "Preview write confirmed."
+    },
+    {
+      "id": "T12",
+      "date": "2026-02-06",
+      "window": "Feb",
+      "domain": "research",
+      "brief": "ask",
+      "mode": "L1",
+      "stages": [
+        "frame",
+        "steer"
+      ],
+      "agents": [
+        "assistant"
+      ],
+      "correction": "no",
+      "iteration": "advance",
+      "review": "na",
+      "outcome": "?",
+      "evidence": "Learner asked for a new example after an explanation.",
+      "response": "Follow-up confirms understanding and requests an example."
+    },
+    {
+      "id": "T13",
+      "date": "2026-02-01",
+      "window": "Feb",
+      "domain": "research",
+      "brief": "?",
+      "mode": "?",
+      "stages": [],
+      "agents": [],
+      "correction": "?",
+      "iteration": "?",
+      "review": "?",
+      "outcome": "?",
+      "evidence": "Only a partial exchange survived. No mode can be established."
+    }
+  ]
+}
