@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.html
+*.json
+!examples/workshop.json
+!examples/quota.json
+.private/
+.DS_Store

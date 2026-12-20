@@ -1,0 +1,19 @@
+{
+  "format": "token-police-analytics",
+  "schema_version": 2,
+  "time_zone": "UTC",
+  "summary": [
+    {
+      "agent_id": "demo",
+      "limit_key": "weekly",
+      "daily": [
+        {
+          "date": "2026-01-04",
+          "confirmed_pp": 8,
+          "unconfirmed_pp": 2,
+          "readings": 5
+        }
+      ]
+    }
+  ]
+}
