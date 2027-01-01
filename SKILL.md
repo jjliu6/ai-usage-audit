@@ -1,12 +1,15 @@
 ---
 name: ai-usage-audit
-description: "Build a personal AI usage profile, monthly AI retrospective, or evidence-based review of human–AI collaboration across tasks, periods and tools. Use for AI 使用画像, 人机协作复盘, AI usage audit and explicit requests to analyze one's AI conversations. Clarify ambiguous retrospectives. Skip repository maintenance, pure quota checks and isolated writing tasks. Ask before accessing history."
+description: "Review AI collaboration across tasks and time. Build a private AI usage profile or monthly retrospective from selected chats. AI 使用画像、月度人机协作复盘。"
+homepage: https://github.com/jjliu6/ai-usage-audit
 version: 2.0.0
 ---
 
 # AI Usage Audit · 2.0
 
 Help a person see how work moves between them and AI, where their choices matter, and what to try next. Reply in their language. No proficiency score, personality type or assumed ideal delegation level.
+
+Clarify ambiguous retrospectives. Skip repository maintenance, quota checks and isolated writing tasks. If the reader wants to reflect on their month instead of evaluating AI use, ask which outcome they want.
 
 ## 1 · Agree on the evidence
 
@@ -35,6 +38,10 @@ For each finding give task IDs, the observed contrast with counts where justifie
 
 ## 4 · Deliver and verify
 
-- Default to a private HTML report plus a concise chat takeaway. Follow the requested format. Offer an editable redacted coding ledger for correction. Use Python 3.10+ and the bundled script if available. Never install packages or require a specific host path. For languages beyond zh/en, no file tools, or inline requests, use the same evidence structure in the requested language directly. Use self-contained markup without remote assets for custom HTML.
+- Default to a private HTML report plus a concise chat takeaway. Follow the requested format. Offer an editable redacted coding ledger for correction. Use Python 3.10+ and the bundled script if available. Never install packages or require a specific host path. For languages beyond zh/en, no file tools, or inline requests, use the same evidence structure in the requested language directly. Use self-contained markup with system fonts. Never embed remote fonts, analytics or auto-loading third-party content. Keep author links in this documentation only. Exclude them from reports, cards and portfolio drafts unless requested.
 - Inspect output for scope, denominators, unsupported claims, arbitrary personal details and rendering issues. Include sampling, omitted scope, status of outcomes, contrasting cases and a practical next step. For a monthly retro revisit the last experiment only if authorized evidence exists. No invented prior period.
 - Generate share cards only on explicit request. Use the separate allowlisted output in the format guide. Never redact private HTML in place. Check small groups and possible reidentification with the user before they share. Do not publish anything. Explain that even the private report and ledger can identify tasks.
+
+## Credits
+
+Built by [Junjie Liu](https://philosophie.ai/authors/junjie-liu) · [LinkedIn](https://www.linkedin.com/in/junjieliu) · [GitHub](https://github.com/jjliu6) · [Philosophie AI](https://philosophie.ai/) · [More skills](https://clawhub.ai/jjliu6)
