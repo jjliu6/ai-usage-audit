@@ -51,4 +51,24 @@ A task can span multiple chats. Recode original evidence for comparisons with v1
 
 The assistant interprets evidence and writes the findings. The renderer counts user- or assistant-coded tasks and checks structure. Both may be wrong. Review the coding and the claims before acting. Ask for corrections by ID. Share only a separately reviewed public artifact. No real chat logs belong in issues or pull requests.
 
-MIT · Junjie Liu / Philosophie AI
+## Release and license
+
+This branch describes 2.0. Check the [ClawHub entry](https://docs.clawhub.ai/jjliu6/skills/ai-usage-audit) for the published version before installing. The earlier release has a different workflow. See [SKILL.md](SKILL.md) for the instructions in this branch. Reports and share cards do not carry author promotions.
+
+[MIT](LICENSE) · Junjie Liu / Philosophie AI
+
+## About the author
+
+I’m [Junjie Liu](https://philosophie.ai/authors/junjie-liu), co-founder and CEO of [Philosophie AI](https://philosophie.ai/). I build tools to see how much one person can do with AI.
+
+[LinkedIn](https://www.linkedin.com/in/junjieliu) · [GitHub](https://github.com/jjliu6) · [More skills on ClawHub](https://clawhub.ai/jjliu6)
+
+## Philosophie AI
+
+At [Philosophie AI](https://philosophie.ai/), we help teams decide where AI can improve their work. We build custom software and train people to use it on their own projects.
+
+## Philosophie Lab
+
+At [Philosophie Lab](https://lab.philosophie.ai/), we study how working with AI changes what people can do, how they make decisions and how they coordinate multiple AI agents.
+
+[Research and open-source projects](https://github.com/Philosophie-Lab)
