@@ -123,7 +123,7 @@ Philosophie AI helps individuals and organizations develop their AI capabilities
 
 [Philosophie Lab](https://lab.philosophie.ai/) is our research and experimentation space, exploring how people work, learn, and create with AI.
 
-[LinkedIn](https://www.linkedin.com/in/junjieliu) · [GitHub](https://github.com/jjliu6) · [Philosophie Lab on GitHub](https://github.com/Philosophie-Lab) · [More skills](https://clawhub.ai/jjliu6)
+[Twitter](https://x.com/jjl13579) · [LinkedIn](https://www.linkedin.com/in/junjieliu) · [GitHub](https://github.com/jjliu6) · [Philosophie Lab on GitHub](https://github.com/Philosophie-Lab) · [More skills](https://clawhub.ai/jjliu6)
 
 ---
 
