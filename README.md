@@ -113,9 +113,17 @@ Like any retrospective, the value compounds over time. Monthly cadence is ideal 
 
 MIT — use it, fork it, improve it.
 
-## Author
+## About the Author
 
-Built by [Junjie Eric Liu](https://linkedin.com/in/junjieliu/) as part of the [ClawHub](https://github.com/jjliu6) skill collection.
+[Junjie Liu](https://philosophie.ai/authors/junjie-liu) is the founder of [Philosophie AI](https://philosophie.ai/), working on AI products, enterprise AI adoption, and human capability development.
+
+## About Philosophie AI
+
+Philosophie AI helps individuals and organizations develop their AI capabilities through training, consulting, and customized AI solutions.
+
+[Philosophie Lab](https://lab.philosophie.ai/) is our research and experimentation space, exploring how people work, learn, and create with AI.
+
+[Twitter](https://x.com/jjl13579) · [LinkedIn](https://www.linkedin.com/in/junjieliu) · [GitHub](https://github.com/jjliu6) · [Philosophie Lab on GitHub](https://github.com/Philosophie-Lab) · [More skills](https://clawhub.ai/jjliu6)
 
 ---
 

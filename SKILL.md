@@ -2,7 +2,8 @@
 name: ai-usage-audit
 author: Junjie Liu / Philosophie AI
 version: 1.0.1
-description: Monthly AI usage retrospective and insights — pulls your recent conversation history, analyzes usage patterns across multiple dimensions, and generates a polished HTML report with an actionable improvement checklist. Trigger when the user says "AI usage audit", "usage review", "review my chats", "monthly retrospective", "analyze my conversations", "how have I been using AI", "月度回顾", "使用审计", "AI 使用回顾". Only trigger when the user explicitly asks for a review of their own AI conversation history; if the request is ambiguous (e.g. a generic "retro"), ask what they mean before starting. Always asks for the user's confirmation before reading any conversation history. Note: this skill requires an AI product with memory or chat history features (e.g. Claude Pro with memory).
+description: >-
+  Monthly AI usage retrospective and insights — pulls your recent conversation history, analyzes usage patterns across multiple dimensions, and generates a polished HTML report with an actionable improvement checklist. Trigger when the user says "AI usage audit", "usage review", "review my chats", "monthly retrospective", "analyze my conversations", "how have I been using AI", "月度回顾", "使用审计", "AI 使用回顾". Only trigger when the user explicitly asks for a review of their own AI conversation history; if the request is ambiguous (e.g. a generic "retro"), ask what they mean before starting. Always asks for the user's confirmation before reading any conversation history. Note: this skill requires an AI product with memory or chat history features (e.g. Claude Pro with memory).
 ---
 
 # AI Usage Audit — Monthly Retrospective & Insights
@@ -55,7 +56,7 @@ Before calling any conversation history tool, tell the user in plain language:
 - What it is for: generating a usage report in this session, which will include conversation titles and short summaries
 - That they can narrow the time range or exclude specific topics
 
-Then wait for an explicit confirmation. If the user's original message already clearly requested the audit and stated the scope (e.g. "run an AI usage audit on my last 30 days of chats"), a one-line notice of what you are about to read is enough — but still give that notice before the first tool call. If the user declines, stop and do not read any history.
+Then wait for an explicit confirmation. If the user declines, stop and do not read any history.
 
 ### Step 1: Determine Analysis Window
 
@@ -218,10 +219,8 @@ The HTML report follows a clean, modern editorial design:
 - Each theme cluster category gets a distinct color (from a fixed palette)
 - High-value = green tones, low-efficiency = orange tones, friction = red tones, highlights = blue tones
 
-### Google Fonts
-```html
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-```
+### Local Fonts
+Use only locally installed fonts. Fall back to a system serif for headings and a system sans-serif for body text. Do not request remote fonts or font stylesheets.
 
 ## Writing Style
 
@@ -239,7 +238,7 @@ The HTML report follows a clean, modern editorial design:
 
 ### Language
 - Write in the language determined by the Language Configuration section
-- Tool names and technical terms stay in English regardless
+- Keep tool names and technical terms in English by default. Follow the user's translation preferences and preserve literal tool identifiers.
 - Conversation titles quoted as-is in their original language
 
 ## Quality Checklist
@@ -266,10 +265,4 @@ Before delivery, verify:
 
 ## Credits
 
-Built by **Junjie Liu / Philosophie AI**
-
-- GitHub: [github.com/jjliu6](https://github.com/jjliu6)
-- LinkedIn: [linkedin.com/in/junjieliu](https://linkedin.com/in/junjieliu/)
-- Website: [philosophie.ai](https://philosophie.ai)
-
-Part of the [ClawHub](https://github.com/jjliu6) skill collection.
+Built by [Junjie Liu](https://philosophie.ai/authors/junjie-liu) · [Twitter](https://x.com/jjl13579) · [LinkedIn](https://www.linkedin.com/in/junjieliu) · [GitHub](https://github.com/jjliu6) · [Philosophie AI](https://philosophie.ai/) · [More skills](https://clawhub.ai/jjliu6)
